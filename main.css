@@ -1,0 +1,709 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.header__container {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 0 80px;
+}
+
+.header__row {
+    padding: 0 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo-wrapper {
+    margin-top: 16px;
+    margin-bottom: 16px;
+
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
+
+.header__clinic-image {
+}
+
+.header__clinic-name {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #111827;
+}
+
+.header__image img {
+
+}
+
+.header__nav {
+
+}
+
+.nav__list {
+    display: flex;
+    column-gap: 31px;
+}
+
+.nav__list a {
+    text-decoration: none;
+    color: #4B5563;
+    transition: color 0.2s ease-in;
+}
+
+.nav__list a:hover {
+    color: #0EA5E9;
+}
+
+.button {
+    padding: 8px 16px;
+
+    text-decoration: none;
+    border-radius: 8px;
+    background-color: #0EA5E9;
+    color: #FFFFFF;
+}
+
+.section__wrapper {
+    height: 600px;
+    background-image: linear-gradient(180deg, rgba(224, 242, 254) 100%, rgba(240, 249, 255) 100%);
+}
+
+.section__row {
+    max-width: 1280px;
+    height: 600px;
+    margin: 0 auto;
+    padding: 76px 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    row-gap: 48px;
+}
+
+.section__row-description {
+    max-width: 584px;
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.section__row-title {
+    margin-bottom: 5px;
+}
+
+.main-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px;
+    color: #111827;
+}
+
+.section__row-text {
+    margin-bottom: 32px;
+}
+
+p {
+    color: #4B5563;
+}
+
+.section__row-buttons {
+    display: flex;
+    column-gap: 16px;
+}
+
+.button--outline {
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 1px solid #0EA5E9;
+    color: #0EA5E9;
+}
+
+.section__row-image {
+    max-width: 584px;
+    padding: 0 68px;
+
+    border-radius: 8px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: 100%;
+}
+
+.benefits {
+
+}
+
+.benefits__column {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px 64px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.benefits__description {
+    padding-top: 64px;
+    padding-bottom: 48px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.benefits__title {
+    margin-bottom: 9px;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #111827;
+}
+
+.benefits__description p {
+    line-height: 24px;
+}
+
+.benefits__text {
+
+}
+
+.benefits__columns-container {
+    max-width: 1216px;
+
+    display: flex;
+    justify-content: center;
+    column-gap: 32px;
+}
+
+.benefits__column-list {
+    width: 384px;
+    height: 236px;
+
+    border-radius: 8px;
+    background-color: #F0F9FF;
+}
+
+.benefits__column-item {
+    padding-top: 25.75px;
+    padding-right: 24px;
+    padding-left: 24px;
+}
+
+.benefits__column-figure {
+    margin-bottom: 4.25px;
+}
+
+.benefits__column-image {
+
+}
+
+.benefits__item-title {
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.benefits__item-text {
+    margin-bottom: 16px;
+}
+
+.benefits__item-link {
+    color: #0EA5E9;
+}
+
+.doctors {
+    background-color: #F9FAFB;
+}
+
+.doctors__column {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px 64px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.doctors__description {
+    padding-top: 64px;
+    padding-bottom: 48px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.doctors__title {
+    margin-bottom: 9px;
+}
+
+.doctors__description {
+    padding-top: 64px;
+    padding-bottom: 48px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.doctors__description p {
+    line-height: 24px;
+}
+
+.doctors__title {
+}
+
+.doctors__columns-container {
+    max-width: 1216px;
+    
+    display: flex;
+    justify-content: center;
+}
+
+.doctors__column-list {
+    display: flex;
+    justify-content: center;
+    column-gap: 32px;
+}
+
+.doctors__column-item {
+    width: 384px;
+    height: 272px;
+    padding: 24px;
+
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.doctors__column-figure {
+    margin-bottom: 16px;
+}
+
+.doctors__column-image {
+    margin: 0 auto;
+
+    border-radius: 9999px;
+}
+
+.doctors__item-name {
+    margin-bottom: 8px;
+}
+
+.doctors__item-speciality {
+    margin-bottom: 12px;
+}
+
+.doctors__item-speciality p {
+    color: #0EA5E9;
+}
+
+.doctors__item-speciality-title {
+}
+
+.doctors__item-description {
+}
+
+.doctors__item-description-text {
+    font-size: 14px;
+}
+
+.testimonials {
+    
+}
+
+.testimonials__column {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px 64px;
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonials__description {
+    padding-top: 64px;
+    padding-bottom: 48px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonials__title {
+}
+
+.testimonials__column-container {
+    max-width: 1216px;
+
+    display: flex;
+    justify-content: center;
+    column-gap: 32px;
+}
+
+.testimonials__column-list {
+    display: flex;
+    justify-content: center;
+    column-gap: 32px;
+}
+
+.testimonials__column-item {
+    width: 384px;
+    height: 208px;
+    padding: 24px;
+
+    border-radius: 8px;
+    background-color: #F0F9FF;
+}
+
+.testimonials__item-content {
+    display: flex;
+    column-gap: 16px;
+}
+
+.testimonials__column-figure {
+}
+.testimonials__column-image {
+    border-radius: 9999px;
+}
+
+.testimonials__author-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonials__column-author {
+}
+
+h5 {
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.testimonials__column-star {
+    color: #FACC15;
+}
+.testimonials__column-commentary {
+    margin-top: 16px;
+}
+
+.contacts {
+    background-color: #0EA5E9;
+}
+
+.contacts__row {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 64px 32px;
+}
+
+.contacts__container {
+    max-width: 1216px;
+    margin: 0 auto;
+    
+    display: flex;
+    justify-content: center;
+}
+
+.contacts__list {
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+    column-gap: 32px;
+}
+
+.contacts__item {
+    width: 384px;
+    height: 116px;
+    text-align: center;
+}
+
+.contacts__icon-wrapper {
+    margin-bottom: 4.25px;
+}
+
+.contacts__icon {
+    margin: 0 auto;
+}
+
+.contacts__item-title {
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #FFFFFF;
+}
+
+.contacts__item-text a {
+    color: #DBEAFE;
+}
+
+.contacts__item-text p {
+    line-height: 24px;
+    color: #DBEAFE;
+}
+
+/* Базовые стили для всего футера */
+.footer {
+    background-color: #111827; /* Темный фон, как на изображении */
+    color: #9CA3AF;
+    padding: 48px 80px;
+}
+
+/* Контейнер для выравнивания блоков */
+.footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Чтобы блоки переносились на маленьких экранах */
+}
+
+/* Отдельные блоки внутри футера */
+.footer__block {
+    max-width: 288px;
+
+    flex-basis: 22%; /* Распределение ширины для 4 колонок */
+    margin-bottom: 20px;
+}
+
+.footer__block a {
+    font-size: 16px;
+}
+
+.footer__logo-wrapper {
+    margin-bottom: 16px;
+
+    display: flex;
+    column-gap: 8px;
+}
+
+/* Заголовки разделов */
+.footer__title {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #FFFFFF;
+}
+
+/* Название клиники */
+.footer__clinic-name {
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    color: #FFFFFF;
+}
+
+/* Описание */
+.footer__description,
+.footer__contact-text {
+    font-size: 16px;
+    line-height: 24px;
+    opacity: 0.8;
+
+    color: #9CA3AF;
+}
+
+/* Списки ссылок */
+/* .footer__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+} */
+
+
+
+.footer__list-item {
+    margin-bottom: 10px;
+}
+
+.footer__contact-item {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
+
+/* Ссылки */
+.footer__link,
+.footer__contact-text {
+    color: #9CA3AF;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 24px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.footer__link:hover,
+.footer__contact-text:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* Нижняя часть футера (копирайт) */
+.footer__bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 33px;
+    text-align: center;
+}
+
+.footer__copyright {
+    font-size: 16px;
+    line-height: 24px;
+    opacity: 0.6;
+    margin: 0;
+
+    color: #9CA3AF;
+}
+
+/* --- АДАПТИВНАЯ ВЕРСТКА --- */
+
+/* Планшеты и маленькие ноутбуки (до 1300px) */
+@media (max-width: 1300px) {
+    .header__container, .section__row, .benefits__column, .doctors__column, .testimonials__column, .contacts__row {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .benefits__columns-container, .doctors__column-list, .testimonials__column-list, .contacts__container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .benefits__column-list, .doctors__column-item, .testimonials__column-item, .contacts__item {
+        width: calc(50% - 20px); /* По 2 в ряд */
+        height: auto; /* Позволяем контенту растягивать блок */
+        padding-bottom: 20px;
+    }
+}
+
+@media (max-width: 1004px) {
+    .footer {
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 884px) {
+    .footer__block {
+        flex-basis: 45%; /* По 2 колонки на строку */
+    }
+
+    .footer__block--logo {
+        flex-basis: 100%; /* Логотип на всю ширину */
+    }
+
+    .footer__block {
+        flex-basis: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .footer__logo-wrapper {
+        justify-content: center;
+    }
+
+    .footer__contact-item {
+        justify-content: center;
+    }
+}
+
+/* Смартфоны (до 768px) */
+@media (max-width: 768px) {
+    /* Хедер */
+    .header__nav {
+        display: none; /* В идеале тут нужен бургер-меню */
+    }
+    
+    .header__row {
+        padding: 15px 0;
+    }
+
+    /* Главная секция */
+    .section__wrapper {
+        height: auto;
+    }
+
+    .section__row {
+        flex-direction: column-reverse; /* Картинка сверху */
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .section__row-description {
+        max-width: 100%;
+    }
+
+    .section__row-buttons {
+        justify-content: center;
+    }
+
+    .section__row-image {
+        padding: 0;
+        margin-bottom: 20px;
+    }
+
+    .main-title {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    /* Карточки (Услуги, Врачи, Отзывы, Контакты) - делаем в 1 колонку */
+    .benefits__column-list, 
+    .doctors__column-item, 
+    .testimonials__column-item, 
+    .contacts__item,
+    .contacts__container {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .contacts__list {
+        flex-direction: column;
+        row-gap: 30px;
+    }
+
+    .contacts__item {
+        height: auto;
+    }
+}
+
+/* Маленькие телефоны (до 480px) */
+@media (max-width: 480px) {
+    .section__row-buttons {
+        flex-direction: column;
+        row-gap: 10px;
+    }
+
+    .button {
+        width: 100%;
+        display: block;
+        box-sizing: border-box;
+    }
+}
